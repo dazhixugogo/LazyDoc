@@ -1,0 +1,23 @@
+{
+    "gateway": {
+        "listen_port": 8080,
+        "auth_service_addr": "127.0.0.1:8081",
+        "ai_service_addr": "127.0.0.1:8082"
+    },
+    "auth_service": {
+        "listen_port": 8081,
+        "db_host": "127.0.0.1",
+        "db_user": "root",
+        "db_pass": "***",
+        "db_name": "***"
+    },
+    "ai_service": {
+        "listen_port": 8082,
+        "api_key": "sk-xxxxxxxxxxxxxxxx",
+        "api_url": "https://api.deepseek.com/chat/completions"
+    },
+    "client": {
+        "server_ip": "127.0.0.1",
+        "watch_path": "C:/Users/***"
+    }
+}
